@@ -1,0 +1,4 @@
+this file will contain the answer for the question 9 which was the following one :
+users and products are both standalone tables so far, with no orders table yet in the picture. Once orders exists (next lesson), which column in users would a foreign key in orders most likely point to, and why does that column make a good primary key in the first place?
+
+answer : It would have to point to the id columns in users , which serves as an ideal primary key because it will ensure it to be immuable, unique and never null
